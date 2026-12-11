@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Helpdesk FAQ Chatbot - an AI-powered FAQ assistant.">
+  <title>HelpDesk AI | FAQ Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">H</span><span>HelpDesk<span class="brand-ai">AI</span></span></a>
+      <span class="status"><i></i> Assistant online</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow"><span></span> SMART IT SUPPORT ASSISTANT</div>
+      <h1>How can we <em>help</em><br>you today?</h1>
+      <p>Ask a question about accounts, software, networks, email or technical support.</p>
+    </section>
+    <section class="chat-card" aria-label="Chat with HelpDesk AI">
+      <div class="chat-head">
+        <div class="bot-avatar">H<span></span></div>
+        <div><strong>HelpDesk Assistant</strong><small>IT support • FAQ knowledge base</small></div>
+        <button id="clear-chat" class="clear-btn" type="button" title="Start a new conversation">↻ <span>New chat</span></button>
+      </div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message-row bot-row">
+          <div class="mini-avatar">H</div>
+          <div class="bubble-wrap"><div class="bubble">Hello! 👋 I'm your IT support assistant. What can I help you with?</div><span class="time">Just now</span></div>
+        </div>
+      </div>
+      <div class="suggestions-label">TRY ASKING</div>
+      <div class="suggestions">
+        <button type="button">How do I reset my password?</button>
+        <button type="button">My Wi-Fi is not working</button>
+        <button type="button">How can I contact IT support?</button>
+      </div>
+      <form id="chat-form" class="composer">
+        <input id="message-input" type="text" maxlength="500" placeholder="Type your question here..." autocomplete="off" aria-label="Your question">
+        <button id="send-btn" type="submit" aria-label="Send message"><span>Send</span><b>➤</b></button>
+      </form>
+      <div class="privacy-note">AI-powered FAQ matching <span>•</span> Do not share passwords or confidential information</div>
+    </section>
+    <footer>HELPDESK AI <span>·</span> FAQ CHATBOT PROJECT</footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body></html>

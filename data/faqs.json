@@ -1,0 +1,319 @@
+[
+  {
+    "category": "Account",
+    "question": "How do I create a new account?",
+    "keywords": [
+      "register",
+      "sign up",
+      "new user",
+      "account creation"
+    ],
+    "answer": "To create an account, open the registration page, enter your name, email address and a strong password, then select Create Account. Verify your email if prompted."
+  },
+  {
+    "category": "Account",
+    "question": "I forgot my password. How can I reset it?",
+    "keywords": [
+      "forgot password",
+      "reset password",
+      "login help"
+    ],
+    "answer": "Select 'Forgot Password' on the sign-in page. Enter your registered email address and follow the password-reset link sent to your inbox. Check your spam folder if you do not see it."
+  },
+  {
+    "category": "Account",
+    "question": "How can I change my account email address?",
+    "keywords": [
+      "update email",
+      "change email",
+      "registered mail"
+    ],
+    "answer": "Sign in, open Account Settings, choose Personal Information, update your email address and complete the verification step sent to the new address."
+  },
+  {
+    "category": "Account",
+    "question": "My account is locked. What should I do?",
+    "keywords": [
+      "locked account",
+      "too many attempts",
+      "cannot sign in"
+    ],
+    "answer": "Wait for the temporary lock period to end. If you still cannot sign in, use the password reset option or contact the IT support team with your registered email."
+  },
+  {
+    "category": "Technical Support",
+    "question": "The website is not loading. How can I fix it?",
+    "keywords": [
+      "site down",
+      "page not opening",
+      "website error"
+    ],
+    "answer": "Check your internet connection, refresh the page, and try a private browser window. You can also clear browser cache or try another browser. If the issue continues, report the error message to support."
+  },
+  {
+    "category": "Technical Support",
+    "question": "What should I do if the application crashes?",
+    "keywords": [
+      "app crash",
+      "application stopped",
+      "software closes"
+    ],
+    "answer": "Restart the application and your device. Install any available updates and note the steps that caused the crash. Share the error message and device details with IT support."
+  },
+  {
+    "category": "Technical Support",
+    "question": "How do I clear browser cache and cookies?",
+    "keywords": [
+      "clear cache",
+      "delete cookies",
+      "browser data"
+    ],
+    "answer": "In your browser settings, open Privacy or History, choose Clear browsing data, select cached images/files and cookies, then clear the data. You may need to sign in again."
+  },
+  {
+    "category": "Technical Support",
+    "question": "Why am I getting a server error?",
+    "keywords": [
+      "500 error",
+      "server issue",
+      "internal server error"
+    ],
+    "answer": "A server error may be temporary. Refresh after a short wait. If it continues, record the page URL, time and error code, then contact the support team."
+  },
+  {
+    "category": "Network",
+    "question": "I cannot connect to Wi-Fi. What can I do?",
+    "keywords": [
+      "wifi not working",
+      "wireless connection",
+      "network issue",
+      "network problem",
+      "internet problem",
+      "connection problem",
+      "connectivity issue",
+      "no internet",
+      "internet not working",
+      "network not working",
+      "cannot connect to internet",
+      "cant connect to wifi",
+      "wifi problem",
+      "wifi issue",
+      "unable to connect",
+      "connection not working"
+    ],
+    "answer": "Make sure Wi-Fi is enabled, reconnect to the correct network, and restart your router or device. If other devices also fail to connect, the network may be temporarily unavailable."
+  },
+  {
+    "category": "Network",
+    "question": "Why is my internet connection slow?",
+    "keywords": [
+      "slow internet",
+      "network speed",
+      "buffering",
+      "slow network",
+      "internet is slow",
+      "wifi is slow",
+      "slow connection",
+      "poor internet speed"
+    ],
+    "answer": "Move closer to the router, pause large downloads, disconnect unused devices and restart the router. If speeds remain low, contact your internet service provider."
+  },
+  {
+    "category": "Network",
+    "question": "How do I connect to a VPN?",
+    "keywords": [
+      "vpn setup",
+      "remote access",
+      "virtual private network"
+    ],
+    "answer": "Open your organization's approved VPN client, enter the server details provided by your IT administrator, and sign in using your authorized credentials. Never share your password or one-time code."
+  },
+  {
+    "category": "Email",
+    "question": "I am not receiving emails. How can I troubleshoot this?",
+    "keywords": [
+      "email missing",
+      "mail not received",
+      "inbox issue"
+    ],
+    "answer": "Check your spam and junk folders, confirm your mailbox is not full, and verify any email filters or forwarding rules. If the problem continues, contact email support."
+  },
+  {
+    "category": "Email",
+    "question": "How do I configure email on my phone?",
+    "keywords": [
+      "mobile email",
+      "phone setup",
+      "mail configuration"
+    ],
+    "answer": "Install your organization's approved email app, choose Add Account, and sign in with your work email. Follow your organization's security and multi-factor authentication instructions."
+  },
+  {
+    "category": "Security",
+    "question": "What is a strong password?",
+    "keywords": [
+      "password security",
+      "secure password",
+      "password tips"
+    ],
+    "answer": "Use a long, unique password or passphrase with a mix of words and characters. Avoid personal information and never reuse your work password on other websites. A password manager can help."
+  },
+  {
+    "category": "Security",
+    "question": "What is phishing?",
+    "keywords": [
+      "suspicious email",
+      "fake link",
+      "online scam"
+    ],
+    "answer": "Phishing is an attempt to steal information through deceptive emails, messages or websites. Do not open suspicious links or attachments. Report the message using your organization's security process."
+  },
+  {
+    "category": "Security",
+    "question": "How do I enable two-factor authentication?",
+    "keywords": [
+      "2fa",
+      "mfa",
+      "two step verification"
+    ],
+    "answer": "Open your account security settings, select Two-Factor or Multi-Factor Authentication, and follow the setup instructions using an approved authenticator app or security method."
+  },
+  {
+    "category": "Software",
+    "question": "How do I install approved software?",
+    "keywords": [
+      "install application",
+      "software download",
+      "setup program"
+    ],
+    "answer": "Use your organization's software portal or an official vendor website. Check that the software is approved by your IT administrator before installing it."
+  },
+  {
+    "category": "Software",
+    "question": "Why is my software update failing?",
+    "keywords": [
+      "update error",
+      "cannot update",
+      "upgrade failed"
+    ],
+    "answer": "Check your internet connection and available disk space, restart the device, and retry the update. If it fails again, note the error code and contact IT support."
+  },
+  {
+    "category": "Hardware",
+    "question": "My laptop is overheating. What should I do?",
+    "keywords": [
+      "computer hot",
+      "fan noise",
+      "overheating"
+    ],
+    "answer": "Place the laptop on a hard, flat surface, keep vents clear, close unnecessary applications and allow it to cool. If overheating continues, request a hardware check."
+  },
+  {
+    "category": "Hardware",
+    "question": "My keyboard or mouse is not working.",
+    "keywords": [
+      "keyboard issue",
+      "mouse issue",
+      "input device"
+    ],
+    "answer": "Reconnect the device, try another USB port or replace its batteries if wireless. Restart the computer and test with another keyboard or mouse if available."
+  },
+  {
+    "category": "Hardware",
+    "question": "My printer is not printing. How can I fix it?",
+    "keywords": [
+      "printer offline",
+      "print job stuck",
+      "printing problem"
+    ],
+    "answer": "Check power, paper, ink or toner, and the printer connection. Confirm the correct printer is selected and clear stuck jobs from the print queue."
+  },
+  {
+    "category": "Data",
+    "question": "How can I back up my important files?",
+    "keywords": [
+      "backup data",
+      "save files",
+      "file recovery"
+    ],
+    "answer": "Use your organization's approved cloud storage or backup solution. Confirm that files have synced successfully and follow company rules for confidential data."
+  },
+  {
+    "category": "Data",
+    "question": "I accidentally deleted a file. Can I recover it?",
+    "keywords": [
+      "restore deleted file",
+      "recycle bin",
+      "file recovery"
+    ],
+    "answer": "First check the Recycle Bin or Trash. If the file was stored in approved cloud storage, check its version history or recovery options. Contact IT support if needed."
+  },
+  {
+    "category": "Support",
+    "question": "How do I contact the IT support team?",
+    "keywords": [
+      "help desk",
+      "raise ticket",
+      "support contact"
+    ],
+    "answer": "Use your organization's official help-desk portal or support email. Include a clear description, the error message, when it happened and the steps you already tried."
+  },
+  {
+    "category": "Support",
+    "question": "What information should I include in a support ticket?",
+    "keywords": [
+      "ticket details",
+      "report issue",
+      "raise complaint"
+    ],
+    "answer": "Include a short title, issue description, steps to reproduce it, date and time, device or browser details, and a screenshot if permitted. Do not include passwords or sensitive data."
+  },
+  {
+    "category": "General",
+    "question": "What services does the IT support team provide?",
+    "keywords": [
+      "support services",
+      "what can you help with"
+    ],
+    "answer": "The IT support team can help with account access, approved software, email, network connectivity, hardware troubleshooting and general technical issues."
+  },
+  {
+    "category": "General",
+    "question": "What are your working hours?",
+    "keywords": [
+      "support hours",
+      "office timing",
+      "availability"
+    ],
+    "answer": "This demo chatbot does not have live company support hours. Please check your organization's official support portal for current availability."
+  },
+  {
+    "category": "General",
+    "question": "Can I speak to a human support agent?",
+    "keywords": [
+      "human agent",
+      "talk to person",
+      "live support"
+    ],
+    "answer": "Yes. For a real support request, use your organization's official help-desk portal or support email and ask for an IT support representative."
+  },
+  {
+    "category": "Security",
+    "question": "Is it safe to share my password with support?",
+    "keywords": [
+      "share password",
+      "password privacy",
+      "credentials"
+    ],
+    "answer": "No. Never share your password, one-time password or recovery codes with anyone, including someone claiming to be support staff."
+  },
+  {
+    "category": "Network",
+    "question": "What is an IP address?",
+    "keywords": [
+      "internet protocol",
+      "network address"
+    ],
+    "answer": "An IP address is a numerical address used to identify a device on a network so that it can communicate with other devices."
+  }
+]
